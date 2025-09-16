@@ -1,0 +1,2 @@
+# Patata-ficticia
+Recomendaciones abiertas 
